@@ -1,0 +1,10 @@
+[package]
+name = "oz-rust-workshop"
+description = "OpenZeppelin Camp 2025 – ZK x Rust Workshop"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+alloy-primitives = "1.0.0"
+num-bigint = "0.4.6"
+num-traits = "0.2.19"

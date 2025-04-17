@@ -1,0 +1,6 @@
+/target
+contracts/lib
+contracts/cache
+contracts/dependencies
+contracts/out
+.devcontainer/
